@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://selamatkan-hiu.netlify.app/sitemap.xml
